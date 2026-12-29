@@ -1,0 +1,21 @@
+barcode	destino	total	nao_classificadas	unicas	retidas
+barcode01_2025	solo	5534	4319	65	1150
+barcode01_2026	solo	3180	1641	89	1450
+barcode02_2025	solo	6238	4304	77	1857
+barcode02_2026	QC	62	34	14	NA
+barcode03_2025	solo	7600	5372	67	2161
+barcode03_2026	solo	3302	2054	66	1182
+barcode04_2025	solo	6754	3857	65	2832
+barcode04_2026	QC	50	39	4	NA
+barcode05_2026	QC	28	18	8	NA
+barcode06_2025	solo	7639	4413	96	3130
+barcode06_2026	solo	20750	15487	106	5157
+barcode07_2025	solo	5987	3325	85	2577
+barcode07_2026	QC	46	34	8	NA
+barcode08_2025	controlo	11738	1515	1	10222
+barcode08_2026	solo	10313	8144	79	2090
+barcode09_2026	sem retidas	38	32	6	0
+barcode10_2026	solo	377	272	24	81
+barcode18_2025	sem metadados	1	1	0	NA
+barcode20_2025	sem metadados	1	0	1	NA
+barcode05_2025	sem coluna	NA	NA	NA	NA
