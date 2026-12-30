@@ -4,6 +4,7 @@
 Licenciatura em Bioinformática · 3.º ano · 1.º semestre · Faculdade de Ciências da Universidade do Porto  
 **Autores** — Afonso Santos e Rafael Santos
 
+**[Como executar a análise](#como-executar)** · [Artigo completo (PDF)](SGM_TP2_Afonso_Santos_Rafael_Santos.pdf)
 
 ## Introdução e objetivos
 
@@ -73,3 +74,4 @@ Nas duas campanhas, identificámos 372 géneros bacterianos. Em 2025, os solos d
 | [locais.tsv](locais.tsv) | Coordenadas dos locais de amostragem por campanha |
 | [requirements.txt](requirements.txt) | Versões de NumPy, SciPy, scikit-learn e Matplotlib |
 | [resultados/](resultados/) | Figuras em PNG, tabelas em TSV e resumo em texto |
+| [Artigo em PDF](SGM_TP2_Afonso_Santos_Rafael_Santos.pdf) | Relatório final com as tabelas suplementares |
