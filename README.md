@@ -16,6 +16,17 @@ A análise em Python parte das contagens por género e tem três objetivos espec
 - Avaliar se os perfis observados em 2026 se aproximam dos locais de referência de 2025.
 - Determinar até que ponto a profundidade de sequenciação e a filtragem de géneros raros alteram as conclusões.
 
+## Estrutura do repositório
+
+| Ficheiro ou pasta | Conteúdo |
+| --- | --- |
+| [analise.py](analise.py) | Código da análise e geração das figuras |
+| [abundancias.tsv](abundancias.tsv) | Contagens por género e por biblioteca |
+| [locais.tsv](locais.tsv) | Coordenadas dos locais de amostragem por campanha |
+| [requirements.txt](requirements.txt) | Versões de NumPy, SciPy, scikit-learn e Matplotlib |
+| [resultados/](resultados/) | Figuras em PNG, tabelas em TSV e resumo em texto |
+| [Artigo em PDF](SGM_TP2_Afonso_Santos_Rafael_Santos.pdf) | Relatório final com as tabelas suplementares |
+
 ## Dados e métodos
 
 Usámos a [tabela de abundâncias da unidade curricular](https://github.com/pascoalf/SGM_26/blob/59a27f09735d9819b3630248a9b7a4c29933da07/epi2me_results/abundance_table_genus_25_26.tsv) da versão `59a27f0`. Os dados necessários já estão incluídos no repositório. A análise começa após a classificação taxonómica e não requer ficheiros FASTQ.
@@ -64,14 +75,3 @@ O programa grava as tabelas e as dez figuras em [resultados/](resultados/). Cada
 ## Resumo dos resultados
 
 Nas duas campanhas, identificámos 372 géneros bacterianos. Em 2025, os solos de floresta e de jardim apresentaram valores médios de diversidade de Shannon semelhantes, mas a composição bacteriana variou mais entre os locais de jardim. A riqueza observada foi sensível à profundidade de sequenciação e à inclusão de géneros raros.
-
-## Estrutura do repositório
-
-| Ficheiro ou pasta | Conteúdo |
-| --- | --- |
-| [analise.py](analise.py) | Código da análise e geração das figuras |
-| [abundancias.tsv](abundancias.tsv) | Contagens por género e por biblioteca |
-| [locais.tsv](locais.tsv) | Coordenadas dos locais de amostragem por campanha |
-| [requirements.txt](requirements.txt) | Versões de NumPy, SciPy, scikit-learn e Matplotlib |
-| [resultados/](resultados/) | Figuras em PNG, tabelas em TSV e resumo em texto |
-| [Artigo em PDF](SGM_TP2_Afonso_Santos_Rafael_Santos.pdf) | Relatório final com as tabelas suplementares |
