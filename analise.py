@@ -247,6 +247,31 @@ for u,v in [(6,10),(8,9),(3,4),(3,5),(4,5)]:
         if terms[g]>0:
             contrib.append([ids[u],ids[v],tax[g][-1],P[u,g],P[v,g],terms[g],100*terms[g]/D[u,v]])
 save('contribuicoes',['a','b','genero','p_a','p_b','parcela_BC','percentagem_BC'],contrib)
+# Cinco géneros dominantes (definidos no limiar principal, nas 11 bibliotecas):
+# médias e extremos por ambiente em 2025, com os três limiares.
+def ordenar_generos(proporcoes):
+    # Mesma regra da Figura 8. Em caso de empate, ordenar pelo nome.
+    medias = 100 * proporcoes.mean(axis=0)
+    ordem = sorted(np.flatnonzero(medias > 0), key=lambda g: (-medias[g], tax[g][-1]))
+    return ordem, medias
+
+top = ordenar_generos(P)[0][:5]
+classificacao = []
+dominantes=[]
+for k in (1,2,3):
+    pk=metrics(k)[1]
+    ordem, medias = ordenar_generos(pk)
+    for posicao, g in enumerate(ordem, 1):
+        classificacao.append([k, posicao, tax[g][-1], medias[g]])
+    for g in top:
+        f,j=100*pk[:3,g],100*pk[3:6,g]
+        dominantes.append([k,tax[g][-1],f.mean(),j.mean(),f.mean()-j.mean(),
+                           f.min(),f.max(),j.min(),j.max()])
+save('classificacao_generos', ['minimo', 'posicao', 'genero', 'media_percentual_11_bibliotecas'], classificacao)
+save('dominantes',['minimo','genero','media_F','media_J','F_menos_J',
+                   'min_F','max_F','min_J','max_J'],dominantes)
+# A direção de cada diferença não muda com o limiar.
+assert (np.sign(np.array([r[4] for r in dominantes]).reshape(3,5))==np.sign([r[4] for r in dominantes[5:10]])).all()
 save('balanco',['ano','iniciais','sem_classificacao','unicas','retidas'],
      [(year,raw[ix].sum(),raw[ix].sum()-X[ix].sum(),X[ix].sum()-N[ix].sum(),N[ix].sum())
       for year,ix in [(2025,slice(0,6)),(2026,slice(6,None))]])

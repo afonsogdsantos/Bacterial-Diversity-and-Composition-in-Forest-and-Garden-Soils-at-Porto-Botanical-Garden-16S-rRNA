@@ -31,6 +31,14 @@ Nas preparações de 20 ng de 2026, os barcodes 07 e 08 correspondem, respetivam
 | Composição taxonómica | Abundâncias relativas por biblioteca | [Filos](resultados/filo.tsv) e [géneros](resultados/genero.tsv) |
 | Sensibilidade | Rarefação, três limiares de abundância e omissão de bibliotecas | [Riqueza por preparação](resultados/riqueza_pares.tsv) e [omissões](resultados/omissoes.tsv) |
 
+## Tabelas suplementares
+
+- **S1** · [Géneros dominantes](resultados/dominantes.tsv). Os cinco géneros foram selecionados pela abundância relativa média nas 11 bibliotecas, com o mínimo de duas leituras por género e por biblioteca. Para cada limiar (1, 2 ou 3 leituras), comparámos os três locais de floresta (F) e os três de jardim (J) de 2025, dando o mesmo peso a cada local. As médias e os extremos estão em percentagem. A diferença F − J está em pontos percentuais.
+- **S2** · [Omissão de bibliotecas](resultados/omissoes.tsv). Cada linha indica os totais após retirar uma biblioteca de 2026. A primeira linha inclui todas as bibliotecas.
+- **S3** · [Partições](resultados/particoes.tsv). A linha `SF1+SF2+SF3` de cada métrica e limiar corresponde à divisão observada. O contraste é a média das nove dissimilaridades entre ambientes menos a média dos seis pares do mesmo ambiente. Os valores por par estão disponíveis para os mínimos de [uma](resultados/pares_min1.tsv), [duas](resultados/pares_min2.tsv) e [três leituras](resultados/pares_min3.tsv).
+
+A [classificação dos géneros](resultados/classificacao_generos.tsv) recalcula a ordem de abundância média nas 11 bibliotecas para cada limiar. Permite verificar a entrada de *Usitatibacter* entre os cinco primeiros com o mínimo de três leituras. A seleção da tabela S1 permanece fixa para comparar os mesmos géneros.
+
 ## Como executar
 
 Usa **Python 3.12** em Ubuntu ou WSL. No GitHub, seleciona **Code → Download ZIP**, extrai o ficheiro e abre o terminal na pasta que contém `analise.py`.
